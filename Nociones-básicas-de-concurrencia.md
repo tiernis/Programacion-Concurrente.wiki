@@ -1,5 +1,3 @@
-# Concurrencia
-
 1. ¿Qué es la concurrencia?
 
 Es la ***capacidad*** de ***ejecutar múltiples actividades en paralelo o simultáneamente***. Por esto y por la ***necesidad de sistemas de cómputo cada vez más poderosos y flexibles***, es que es un ***factor relevante*** para el ***diseño de hardware, sistemas operativos, multiprocesadores, computación distribuida, etc***.
